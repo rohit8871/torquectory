@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Torquectory is an independent game development studio creating engaging Android gaming experiences.">
+  <meta name="theme-color" content="#101827">
+  <title>Torquectory | Independent Game Development</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1220;
+      color: #f5f7fb;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid #263247;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      color: #c1ccdc;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 105px 0 95px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at top, #263b60 0%, #101827 55%, #0b1220 100%);
+    }
+
+    .eyebrow {
+      color: #65d6a6;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.12;
+      margin: 20px 0;
+      letter-spacing: -2px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #c0cada;
+      font-size: 17px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 13px 27px;
+      background: #65d6a6;
+      color: #102018;
+      border-radius: 7px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background: #8ae7bd;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .section-description {
+      color: #aab7c9;
+      margin-bottom: 35px;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .game-card {
+      background: #151f30;
+      border: 1px solid #29364a;
+      border-radius: 13px;
+      padding: 28px;
+      transition: 0.25s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-5px);
+      border-color: #65d6a6;
+    }
+
+    .game-number {
+      color: #65d6a6;
+      font-size: 13px;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    .game-card h3 {
+      font-size: 21px;
+      margin: 15px 0 10px;
+    }
+
+    .game-card p {
+      color: #aab7c9;
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 5px 11px;
+      background: #263c37;
+      color: #80e1b4;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    .about {
+      background: #111b2a;
+    }
+
+    .about-content {
+      max-width: 760px;
+    }
+
+    .about-content p {
+      color: #b5c1d1;
+      margin-top: 15px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #aab7c9;
+      margin-top: 12px;
+    }
+
+    footer {
+      border-top: 1px solid #263247;
+      padding: 25px 0;
+      text-align: center;
+      color: #8290a4;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .nav-links {
+        gap: 12px;
+        font-size: 12px;
+      }
+
+      .logo {
+        font-size: 19px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .games {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#">TORQUECTORY</a>
+
+        <div class="nav-links">
+          <a href="#games">Games</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Independent Game Development</div>
+
+        <h1>IMAGINE. BUILD. PLAY.</h1>
+
+        <p>
+          We create engaging gaming experiences for Android,
+          combining creativity, technology and interactive gameplay.
+        </p>
+
+        <a class="button" href="#games">EXPLORE OUR GAMES</a>
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="container">
+
+        <h2 class="section-title">Our Games</h2>
+
+        <p class="section-description">
+          Meet the games we are developing at Torquectory.
+        </p>
+
+        <div class="games">
+
+          <article class="game-card">
+            <div class="game-number">GAME 01</div>
+            <h3>DukaanPathshala</h3>
+            <p>
+              An Android gaming project being developed
+              under the Torquectory brand.
+            </p>
+            <span class="status">IN DEVELOPMENT</span>
+          </article>
+
+          <article class="game-card">
+            <div class="game-number">GAME 02</div>
+            <h3>Shehar Bachao</h3>
+            <p>
+              An Android gaming project being developed
+              under the Torquectory brand.
+            </p>
+            <span class="status">IN DEVELOPMENT</span>
+          </article>
+
+          <article class="game-card">
+            <div class="game-number">GAME 03</div>
+            <h3>DhalSquade</h3>
+            <p>
+              An Android gaming project being developed
+              under the Torquectory brand.
+            </p>
+            <span class="status">IN DEVELOPMENT</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-content">
+          <h2 class="section-title">About Torquectory</h2>
+
+          <p>
+            Torquectory is an independent game development
+            brand focused on creating interactive and engaging
+            gaming experiences.
+          </p>
+
+          <p>
+            Our goal is to develop enjoyable games, continuously
+            improve gameplay and bring new ideas to players
+            through Android applications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+
+        <p>
+          For questions, feedback or business enquiries,
+          contact our development team.
+        </p>
+
+        <a class="button"
+           href="mailto:torquectory.games@gmail.com">
+          CONTACT US
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Torquectory.
+      All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
